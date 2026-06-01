@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProService - Premium Freelance Portfolio & Earning Blueprint</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">
+            <div class="logo-dot"></div>
+            Pro<span>Service</span>
+        </div>
+        <nav>
+            <button class="nav-btn active" onclick="switchTab('portfolio')">
+                <i class="fa-solid fa-briefcase"></i> Dịch Vụ & Báo Giá
+            </button>
+            <button class="nav-btn special" onclick="openBlueprintUnlock()">
+                <i class="fa-solid fa-graduation-cap"></i> Cẩm Nang Kiếm Tiền (Blueprint)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- ================= PORTFOLIO TAB ================= -->
+        <section id="portfolio-tab" class="tab-content active">
+            <div class="section-header">
+                <span class="section-tag">Dịch vụ Freelance Cao Cấp</span>
+                <h1 class="section-title">Giải Pháp Số Hóa Thông Minh & Tốc Độ</h1>
+                <p class="section-desc">Cung cấp các dịch vụ chất lượng cao về Dịch thuật dịch tài liệu, Viết bài Content chuẩn SEO và Thiết kế tài liệu chuyên nghiệp giúp tối ưu doanh nghiệp của bạn.</p>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Services Cards List -->
+                <div class="services-container">
+                    
+                    <!-- Service 1: Translation -->
+                    <div class="service-card selected" onclick="selectService('translation', this)">
+                        <div class="service-icon-wrapper">
+                            <i class="fa-solid fa-language"></i>
+                        </div>
+                        <div class="service-info">
+                            <div class="service-title-row">
+                                <h3 class="service-name">Dịch Thuật Đa Ngôn Ngữ</h3>
+                                <span class="service-base-price">Từ 5 USD</span>
+                            </div>
+                            <p class="service-desc">Dịch thuật chuyên sâu tài liệu, bài viết, sách hoặc phụ đề từ Anh-Việt, Trung-Việt, Nhật-Việt hoặc ngược lại với độ chính xác cao.</p>
+                            <div class="service-features">
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Văn phong tự nhiên</span>
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Hiệu đính chuẩn từ vựng</span>
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Định dạng tài liệu gốc</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 2: SEO Article Writing -->
+                    <div class="service-card" onclick="selectService('writing', this)">
+                        <div class="service-icon-wrapper">
+                            <i class="fa-solid fa-pen-nib"></i>
+                        </div>
+                        <div class="service-info">
+                            <div class="service-title-row">
+                                <h3 class="service-name">Viết Bài Content Chuẩn SEO</h3>
+                                <span class="service-base-price">Từ 8 USD</span>
+                            </div>
+                            <p class="service-desc">Viết bài đăng blog, bài viết PR sản phẩm, nội dung Social Media (Facebook/Instagram) chuẩn SEO thu hút khách hàng tiềm năng.</p>
+                            <div class="service-features">
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Nghiên cứu từ khóa tốt</span>
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> 100% không trùng lặp</span>
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Đầy đủ định dạng Heading</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service 3: Presentation/Slide Design -->
+                    <div class="service-card" onclick="selectService('design', this)">
+                        <div class="service-icon-wrapper">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <div class="service-info">
+                            <div class="service-title-row">
+                                <h3 class="service-name">Thiết Kế Slide / Thuyết Trình</h3>
+                                <span class="service-base-price">Từ 10 USD</span>
+                            </div>
+                            <p class="service-desc">Thiết kế Slide Powerpoint, Pitch Deck gọi vốn, tài liệu nội bộ công ty chuyên nghiệp, hiện đại, bắt mắt người xem.</p>
+                            <div class="service-features">
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Đồng bộ nhận diện thương hiệu</span>
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Đồ họa, Icon cao cấp</span>
+                                <span class="feature-item"><i class="fa-solid fa-circle-check"></i> Xuất file PPTX, PDF gốc</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Calculator Panel (Sticky) -->
+                <div class="checkout-panel">
+                    <div class="glass-card">
+                        <h3 class="calc-title">
+                            <i class="fa-solid fa-calculator"></i> Dự Toán Dịch Vụ
+                        </h3>
+                        
+                        <!-- Range slider (e.g. quantity/units) -->
+                        <div class="calc-group">
+                            <div class="calc-label-row">
+                                <span id="unit-label">Số từ tài liệu:</span>
+                                <span class="calc-value-badge" id="slider-val-badge">1000 từ</span>
+                            </div>
+                            <input type="range" class="range-slider" id="quantity-slider" min="200" max="5000" step="100" value="1000" oninput="calculatePrice()">
+                        </div>
+
+                        <!-- Checkbox options (Add-ons) -->
+                        <div class="calc-group">
+                            <div class="calc-label-row">
+                                <span>Tùy chọn bổ sung:</span>
+                            </div>
+                            <div class="option-checkbox-group">
+                                <div class="option-checkbox-item" id="chk-express" onclick="toggleAddon('express', this)">
+                                    <div class="checkbox-left">
+                                        <div class="checkbox-custom" id="chk-express-box"><i class="fa-solid fa-check"></i></div>
+                                        <span>Hoàn thành siêu tốc (24h)</span>
+                                    </div>
+                                    <span class="checkbox-price">+5.00 USD</span>
+                                </div>
+                                <div class="option-checkbox-item" id="chk-source" onclick="toggleAddon('sourceFile', this)">
+                                    <div class="checkbox-left">
+                                        <div class="checkbox-custom" id="chk-source-box"><i class="fa-solid fa-check"></i></div>
+                                        <span>Gửi File thiết kế gốc (.docx, .pptx)</span>
+                                    </div>
+                                    <span class="checkbox-price">+3.00 USD</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Price display display -->
+                        <div class="price-display-box">
+                            <p class="price-sub">Ước tính chi phí</p>
+                            <h2 class="price-main">$<span id="price-val">8.00</span></h2>
+                            <p class="price-vnd">~ <span id="price-vnd-val">192.000</span> VNĐ</p>
+                        </div>
+
+                        <!-- Checkout CTA -->
+                        <button class="cta-button" onclick="contactOrder()">
+                            <i class="fa-brands fa-telegram"></i> Đặt Hàng & Liên Hệ Ngay
+                        </button>
+                    </div>
+
+                    <!-- Trust Stats -->
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <h4 class="stat-val">100%</h4>
+                            <p class="stat-label">Hài Lòng</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="stat-val">24h</h4>
+                            <p class="stat-label">Hỗ trợ</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4 class="stat-val">0k</h4>
+                            <p class="stat-label">Đặt cọc</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= BLUEPRINT TAB (Private Guide) ================= -->
+        <section id="blueprint-tab" class="tab-content">
+            <div class="section-header">
+                <span class="section-tag" style="color: var(--color-purple);"><i class="fa-solid fa-key"></i> Quyền truy cập VIP</span>
+                <h1 class="section-title">Cẩm Nang Hành Động Kiếm 5-10$/Ngày</h1>
+                <p class="section-desc">Hướng dẫn chi tiết cách tự triển khai các dịch vụ số bằng AI và cách thức tiếp cận hàng ngàn khách hàng tiềm năng mà không tốn chi phí quảng cáo.</p>
+            </div>
+
+            <div class="blueprint-layout">
+                <!-- Sidebar steps selection -->
+                <aside class="blueprint-sidebar">
+                    <h4 class="blueprint-side-title">Mục lục cẩm nang</h4>
+                    <ul class="blueprint-nav-list">
+                        <li>
+                            <button class="blueprint-nav-item active" onclick="switchBlueprintStep(1, this)">
+                                <i class="fa-solid fa-rocket"></i> Bước 1: Treo Website
+                            </button>
+                        </li>
+                        <li>
+                            <button class="blueprint-nav-item" onclick="switchBlueprintStep(2, this)">
+                                <i class="fa-solid fa-user-plus"></i> Bước 2: Setup Kênh Tìm Khách
+                            </button>
+                        </li>
+                        <li>
+                            <button class="blueprint-nav-item" onclick="switchBlueprintStep(3, this)">
+                                <i class="fa-solid fa-brain"></i> Bước 3: Dùng AI Tạo Sản Phẩm
+                            </button>
+                        </li>
+                        <li>
+                            <button class="blueprint-nav-item" onclick="switchBlueprintStep(4, this)">
+                                <i class="fa-solid fa-paper-plane"></i> Bước 4: Chào Hàng Hiệu Quả
+                            </button>
+                        </li>
+                        <li>
+                            <button class="blueprint-nav-item" onclick="switchBlueprintStep(5, this)">
+                                <i class="fa-solid fa-calendar-check"></i> Bước 5: Kế Hoạch 1 Ngày
+                            </button>
+                        </li>
+                    </ul>
+                </aside>
+
+                <!-- Blueprint Step Details -->
+                <div class="blueprint-content">
+                    <div class="glass-card">
+                        
+                        <!-- STEP 1: Deploy website for free -->
+                        <div id="bp-step-1" class="step-content active">
+                            <div class="bp-header">
+                                <h2 class="bp-title"><i class="fa-solid fa-rocket"></i> Bước 1: Đưa website Portfolio lên mạng miễn phí</h2>
+                                <p class="bp-subtitle">Sở hữu trang web chào hàng và báo giá của riêng bạn để trông chuyên nghiệp nhất.</p>
+                            </div>
+                            
+                            <div class="bp-alert">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <div class="bp-alert-text">
+                                    <strong>Tại sao cần làm điều này?</strong> Khách hàng trên mạng rất sợ bị lừa. Việc gửi cho họ một trang web chuyên nghiệp, sạch đẹp có thương hiệu riêng và có công cụ tính giá tự động sẽ tăng uy tín của bạn lên gấp 5 lần so với người khác.
+                                </div>
+                            </div>
+
+                            <ul class="bp-checklist">
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Đăng ký tài khoản <strong>GitHub</strong> miễn phí tại <a href="https://github.com" target="_blank" style="color: var(--color-teal);">github.com</a>.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Tạo một <strong>Repository mới</strong> với tên bất kỳ (ví dụ: `freelance-portfolio`).</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Tải các file của dự án này (`index.html`, `style.css`, `app.js`) lên thư mục đó.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Vào mục <strong>Settings -> Pages</strong>, tại mục Build and deployment chọn nhánh <strong>`main`</strong> và lưu lại.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Chờ 1-2 phút, GitHub sẽ cấp cho bạn một đường link miễn phí dạng `https://vhrvbbdvdz.github.io/freelance-portfolio` để gửi cho khách.</div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 2: Channel configuration -->
+                        <div id="bp-step-2" class="step-content">
+                            <div class="bp-header">
+                                <h2 class="bp-title"><i class="fa-solid fa-user-plus"></i> Bước 2: Tạo dựng các kênh đón nhận đơn hàng</h2>
+                                <p class="bp-subtitle">Nơi bạn sẽ xuất hiện để khách hàng tìm thấy bạn.</p>
+                            </div>
+
+                            <div class="tools-grid">
+                                <div class="tool-card">
+                                    <div class="tool-icon"><i class="fa-brands fa-facebook"></i></div>
+                                    <h4 class="tool-name">Group Facebook Freelance</h4>
+                                    <p class="tool-desc">Tham gia vào các hội nhóm như "Hội tìm kiếm dịch thuật", "Viết bài chuẩn SEO thuê", "Freelancer Việt Nam". Hàng ngày có hàng chục tin đăng tìm người làm.</p>
+                                </div>
+                                <div class="tool-card">
+                                    <div class="tool-icon"><i class="fa-brands fa-fiverr"></i></div>
+                                    <h4 class="tool-name">Fiverr & Upwork</h4>
+                                    <p class="tool-desc">Đăng ký tài khoản và tạo các dịch vụ (Gig) về: "Dịch thuật tài liệu Anh Việt chuyên nghiệp", "Thiết kế Slide Powerpoint nhanh".</p>
+                                </div>
+                                <div class="tool-card">
+                                    <div class="tool-icon"><i class="fa-solid fa-users"></i></div>
+                                    <h4 class="tool-name">Cộng đồng sinh viên</h4>
+                                    <p class="tool-desc">Tham gia các hội làm slide thuyết trình, dịch tài liệu nghiên cứu khoa học cho học sinh, sinh viên các trường đại học.</p>
+                                </div>
+                            </div>
+
+                            <ul class="bp-checklist">
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Đăng ký tài khoản <strong>Upwork</strong>, <strong>Fiverr</strong>, và làm sạch trang cá nhân Facebook/LinkedIn.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Chỉnh sửa thông tin liên hệ trong tệp <strong>`app.js`</strong> của bạn (Thay số Zalo, Link Telegram để khách hàng click sẽ tự tạo tin nhắn đặt hàng gửi thẳng cho bạn).</div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 3: Delivering Work using AI -->
+                        <div id="bp-step-3" class="step-content">
+                            <div class="bp-header">
+                                <h2 class="bp-title"><i class="fa-solid fa-brain"></i> Bước 3: Cách sử dụng AI để tạo ra sản phẩm chất lượng cao</h2>
+                                <p class="bp-subtitle">Bí kíp nhân 10 tốc độ làm việc mà khách hàng vẫn hài lòng.</p>
+                            </div>
+
+                            <div class="bp-alert" style="background: rgba(16, 185, 129, 0.05); border-left-color: var(--color-green);">
+                                <i class="fa-solid fa-lightbulb" style="color: var(--color-green);"></i>
+                                <div class="bp-alert-text">
+                                    <strong>Công thức vàng:</strong> AI làm thô (70%) + Bạn kiểm tra, sửa từ địa phương & văn phong (30%). Không bao giờ copy nguyên xi kết quả từ AI rồi gửi khách!
+                                </div>
+                            </div>
+
+                            <div class="tools-grid">
+                                <div class="tool-card">
+                                    <div class="tool-icon" style="color: #ef4444;"><i class="fa-solid fa-robot"></i></div>
+                                    <h5 class="tool-name">Gemini / ChatGPT</h5>
+                                    <p class="tool-desc">Dùng để dịch thuật thô, viết cấu trúc bài đăng blog SEO, gợi ý ý tưởng thiết kế slide.</p>
+                                    <a class="tool-link" href="https://gemini.google.com" target="_blank">Truy cập Gemini <i class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                                <div class="tool-card">
+                                    <div class="tool-icon" style="color: #4f46e5;"><i class="fa-solid fa-pen-nib"></i></div>
+                                    <h5 class="tool-name">Lorca / Grammarly</h5>
+                                    <p class="tool-desc">Kiểm tra chính tả, ngữ pháp tiếng Anh nếu bạn nhận dịch tài liệu sang tiếng Anh cho khách.</p>
+                                </div>
+                                <div class="tool-card">
+                                    <div class="tool-icon" style="color: #ec4899;"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                                    <h5 class="tool-name">Canva / Gamma App</h5>
+                                    <p class="tool-desc">Gamma.app tự động tạo slide từ nội dung cực đẹp chỉ trong 30 giây. Sau đó bạn xuất qua Canva/Powerpoint chỉnh lại.</p>
+                                    <a class="tool-link" href="https://gamma.app" target="_blank">Truy cập Gamma <i class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                            </div>
+
+                            <ul class="bp-checklist">
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Mẫu câu lệnh dịch thuật tốt: <i>"Hãy đóng vai chuyên gia dịch thuật. Dịch đoạn văn bản chuyên ngành y tế dưới đây từ tiếng Anh sang tiếng Việt, dịch thoát ý, tự nhiên, chuẩn văn phong Việt Nam: [Nhập văn bản]"</i>.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text">Mẫu câu lệnh viết bài SEO: <i>"Tôi cần viết một bài blog 800 từ về chủ đề '[Chủ đề]'. Tìm và phân bổ các từ khóa sau tự nhiên trong bài: [Từ khóa]. Viết cấu trúc rõ ràng với thẻ H2, H3. Văn phong lôi cuốn"</i>.</div>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- STEP 4: Pitching templates -->
+                        <div id="bp-step-4" class="step-content">
+                            <div class="bp-header">
+                                <h2 class="bp-title"><i class="fa-solid fa-paper-plane"></i> Bước 4: Chào hàng thu hút khách (Dưới 3 phút)</h2>
+                                <p class="bp-subtitle">Sao chép mẫu thư đề xuất (Proposal) giúp tăng 80% tỷ lệ phản hồi từ khách hàng.</p>
+                            </div>
+
+                            <!-- Template 1 -->
+                            <div class="template-box">
+                                <div class="template-header">
+                                    <span class="template-lang">MẪU 1: CHÀO KHÁCH TRÊN GROUP FACEBOOK / FORUM</span>
+                                    <button class="copy-btn" onclick="copyTemplate('temp-fb')">
+                                        <i class="fa-regular fa-copy"></i> Sao chép
+                                    </button>
+                                </div>
+                                <div class="template-body" id="temp-fb">Chào anh/chị, em thấy mình đang cần dịch tài liệu [Tên tài liệu/ngôn ngữ] đúng không ạ?
+
+Em đã có kinh nghiệm dịch thuật hơn 2 năm trong lĩnh vực này và từng hoàn thành nhiều dự án tương tự. Em có thể gửi anh/chị xem trước 1-2 trang dịch mẫu miễn phí từ chính tài liệu của anh/chị để kiểm tra chất lượng trước khi quyết định.
+
+Anh/chị có thể xem nhanh báo giá tự động và các gói dịch vụ em đang cung cấp tại trang web của em: https://vhrvbbdvdz.github.io/freelance-portfolio
+
+Mong được hợp tác lâu dài với anh/chị ạ!</div>
+                            </div>
+
+                            <!-- Template 2 -->
+                            <div class="template-box">
+                                <div class="template-header">
+                                    <span class="template-lang">MẪU 2: GỬI PITCH GỌI KHÁCH HÀNG DOANH NGHIỆP/BLOG</span>
+                                    <button class="copy-btn" onclick="copyTemplate('temp-seo')">
+                                        <i class="fa-regular fa-copy"></i> Sao chép
+                                    </button>
+                                </div>
+                                <div class="template-body" id="temp-seo">Dear [Tên Blog/Doanh nghiệp],
+
+Em có đọc qua các bài viết trên trang [Tên website khách] và thấy nội dung rất hữu ích. Tuy nhiên, em nhận thấy trang của mình đang thiếu một số chủ đề rất hot mà độc giả đang tìm kiếm như: [Chủ đề gợi ý].
+
+Em là một Freelance Writer chuyên viết bài chuẩn SEO. Em xin phép gửi ý tưởng nội dung này kèm theo trang portfolio giới thiệu năng lực của em để anh/chị tham khảo: https://vhrvbbdvdz.github.io/freelance-portfolio
+
+Em rất vui nếu được đóng góp bài viết chất lượng cao cho trang của mình. Em cám ơn anh/chị đã dành thời gian!</div>
+                            </div>
+                        </div>
+
+                        <!-- STEP 5: Daily check lists -->
+                        <div id="bp-step-5" class="step-content">
+                            <div class="bp-header">
+                                <h2 class="bp-title"><i class="fa-solid fa-calendar-check"></i> Bước 5: Kế hoạch làm việc 1 ngày để có 5-10$</h2>
+                                <p class="bp-subtitle">Quy trình rèn luyện kỷ luật tạo ra thu nhập thụ động bền vững.</p>
+                            </div>
+
+                            <ul class="bp-checklist">
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text"><strong>08:00 - 08:30:</strong> Lướt 3-5 group Facebook Freelance và mục tìm việc mới trên Upwork/Fiverr. Lưu lại 3 bài đăng tìm người phù hợp nhất.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text"><strong>08:30 - 09:00:</strong> Chỉnh sửa Mẫu thư chào hàng (ở Bước 4) gửi cho 3 khách hàng đó kèm link website của bạn.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text"><strong>11:30 - 12:00:</strong> Kiểm tra tin nhắn phản hồi của khách hàng. Trả lời và chốt deal ngay lập tức bằng việc gửi dịch mẫu trước 1 đoạn ngắn.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text"><strong>14:00 - 16:00:</strong> Sử dụng Gemini/ChatGPT để làm bài. Đọc và chỉnh sửa lại văn phong cho mượt mà trước khi gửi file hoàn thành cho khách hàng.</div>
+                                </li>
+                                <li class="bp-checklist-item" onclick="toggleChecklist(this)">
+                                    <div class="checkbox-custom"><i class="fa-solid fa-check"></i></div>
+                                    <div class="bp-checklist-text"><strong>19:00:</strong> Nhận thanh toán qua chuyển khoản ngân hàng hoặc ví điện tử (Ví dụ: 1 bài viết SEO = 150k-200k (~7-8$) hoặc dịch 1000 từ = 120k (~5$)).</div>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        &copy; 2026 ProService Platform. Thiết kế và phát triển bởi Đối tác AI.
+    </footer>
+
+    <!-- Passkey Access Modal (For Blueprint) -->
+    <div class="modal-overlay" id="unlock-modal">
+        <div class="modal-card">
+            <div class="modal-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3 class="modal-title">Nhập mã truy cập</h3>
+            <p class="modal-desc">Vui lòng nhập mã bảo mật để kích hoạt Cẩm nang hướng dẫn kiếm tiền (Mã mặc định là <strong>123456</strong>)</p>
+            <input type="password" class="modal-input" id="passkey-input" placeholder="••••••" maxlength="6" onkeydown="if(event.key === 'Enter') verifyPasskey()">
+            <div class="modal-actions">
+                <button class="modal-btn cancel" onclick="closeBlueprintUnlock()">Đóng</button>
+                <button class="modal-btn confirm" onclick="verifyPasskey()">Xác nhận</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-box"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
