@@ -121,3 +121,40 @@ Sự thật nào làm bạn bất ngờ nhất? Bình luận cho mình biết nh
 Nguồn tham khảo: National Geographic, Natural History Museum (London), tạp chí Nature, Guinness World Records.
 ```
 Mốc thời gian là ước đoán, sửa lại sau khi dựng video.
+
+---
+
+## Kế hoạch quay và dựng
+
+### Chuẩn bị (1 buổi)
+- **Thu giọng:** điện thoại là đủ. Ngồi trong phòng nhỏ có rèm, chăn hoặc tủ quần áo để giảm tiếng vọng. Để điện thoại cách miệng khoảng một gang tay.
+- **Đọc từng đoạn** (mở đầu, ý 1, ý 2, ý 3, kết), mỗi đoạn một tệp. Đọc sai thì dừng 2 giây rồi đọc lại cả câu, lúc dựng chỉ cần cắt bỏ phần hỏng.
+- **Phần mềm dựng miễn phí:** CapCut (điện thoại hoặc máy tính) hoặc DaVinci Resolve (máy tính).
+
+### Danh sách hình cần tìm (B-roll)
+Chỉ lấy hình được phép dùng lại, và ghi nguồn trong phần mô tả nếu giấy phép yêu cầu.
+- **Wikimedia Commons:** ảnh hóa thạch, hình dựng Meganeura, Yutyrannus, Paraceratherium, bản đồ đảo Wrangel. Xem giấy phép của từng ảnh.
+- **Pexels / Pixabay:** kim tự tháp, rừng rậm, đầm lầy, tuyết, con gà, chim bồ câu, voi.
+- **Tự quay:** con gà và đùi gà (cảnh hài ở ý 2).
+
+| Đoạn | Hình cần có |
+|---|---|
+| Mở đầu | Kim tự tháp Giza; voi ma mút trên tuyết (hình dựng); con gà nhìn thẳng máy quay |
+| Ý 1 | Rừng, đầm lầy; Meganeura; ảnh so sánh chuồn chuồn, Meganeura và bồ câu |
+| Ý 2 | Hóa thạch có lông vũ; Yutyrannus; bộ xương chân khủng long và chân gà |
+| Ý 3 | Paraceratherium cạnh voi và người; bản đồ đảo Wrangel |
+| Kết | Ghép nhanh Meganeura, con gà, voi ma mút; màn hình cuối |
+
+### Các bước dựng
+1. Xếp các tệp giọng đọc theo thứ tự, cắt chỗ đọc hỏng và khoảng lặng dài hơn nửa giây.
+2. Đặt hình lên trên giọng đọc. Mỗi hình chỉ hiện 3–5 giây, rồi đổi hình hoặc phóng to dần để màn hình không đứng yên.
+3. Chèn chữ lên màn hình ở các con số: "70 cm", "66 triệu năm", "4,8 m", "15–20 tấn".
+4. Thêm phụ đề tự động (CapCut có sẵn), rồi đọc lại để sửa lỗi chính tả và tên riêng.
+5. Thêm nhạc nền không bản quyền (thư viện âm thanh của YouTube), để nhỏ hơn giọng nói nhiều.
+6. Màn hình cuối dài 20 giây để gắn nút Đăng ký và video khác.
+7. Xuất video 1080p, 30 khung hình/giây.
+
+### Trước khi đăng
+- Xem lại toàn bộ trên điện thoại: chữ có đủ to không, nhạc có át giọng không.
+- Ghi lại mốc thời gian thật của từng chương để sửa phần mô tả.
+- Xuất bản ghi lời thoại có mốc thời gian (tệp phụ đề .srt từ CapCut), dùng để cắt Shorts.
