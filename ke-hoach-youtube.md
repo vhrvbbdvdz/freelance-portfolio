@@ -248,7 +248,7 @@ Có tiền rồi thì xem video này để rút về ngân hàng nhé.
 3. "Không cần giỏi tiếng Anh": có đúng với việc dịch Anh–Việt không, hay chỉ đúng với việc làm slide. Nên nói rõ.
 4. Câu chuyện bạn sinh viên dịch tóm tắt bài báo (giá, thời gian, số đơn): chỉ giữ nếu là chuyện thật, có người đồng ý cho kể.
 5. Ví dụ "consideration" bị AI dịch sai: thử lại với công cụ AI bạn dùng, vì kết quả có thể khác.
-6. Nghĩa của "consideration" trong hợp đồng là đúng là "khoản đối ứng" không: hỏi người làm luật hoặc tra từ điển pháp lý.
+6. Nghĩa của "consideration" trong hợp đồng có đúng là "khoản đối ứng" không: hỏi người làm luật hoặc tra từ điển pháp lý.
 7. Quy định của các nhóm Facebook có cho bình luận chào dịch vụ không.
 8. Fiverr có cho để giá thấp nhất là 5$ không, và người bán thực nhận bao nhiêu sau phí.
 9. Quy định của Fiverr về việc xin khách đánh giá: Fiverr có thể cấm đổi giá rẻ lấy đánh giá tốt. Nếu cấm, phải sửa câu này.
