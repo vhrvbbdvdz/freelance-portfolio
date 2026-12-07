@@ -178,3 +178,78 @@ Top 3 video (tên | lượt xem | tỷ lệ nhấp | thời lượng xem TB | đ
 3. **Shorts kéo người xem sang video dài.** *Thành công khi* sau 14 ngày, nguồn "YouTube Shorts" xuất hiện ở video dài và có người đăng ký mới từ Shorts.
 
 Mỗi lần chỉ đổi một thứ.
+
+---
+
+## Kịch bản 2: "Kiếm 5$ đầu tiên bằng AI: Hướng dẫn cho người mới" (5–6 phút)
+
+> Người xem: sinh viên, người mới chưa từng nhận việc online. Chỗ **[X]** là thông tin phải kiểm tra hoặc thay bằng trải nghiệm thật của bạn.
+
+### Mở đầu (0:00–0:30)
+5 đô. Khoảng [X] nghìn đồng.
+Nghe thì ít. Nhưng đó là đồng tiền khó kiếm nhất.
+Vì sau đơn đầu tiên, đơn thứ hai dễ hơn nhiều.
+Video này chỉ bạn cách kiếm 5 đô đầu tiên bằng AI.
+Không cần vốn. Không cần giỏi tiếng Anh.
+Chỉ cần một chiếc máy tính và 3 bước.
+
+[B-ROLL: thông báo "Bạn có đơn hàng mới" trên điện thoại]
+[B-ROLL: chữ "5$ = [X]đ" hiện to giữa màn hình]
+
+### Ý 1: Chọn một việc thật nhỏ
+Đừng nhận đủ thứ.
+Hãy chọn đúng một việc. Việc mà AI giúp bạn làm nhanh.
+Ví dụ: dịch một tài liệu ngắn. Hoặc làm một bộ slide 10 trang.
+Việc nhỏ thì khách dễ tin người mới.
+**Ví dụ:** Một bạn sinh viên chỉ nhận dịch tóm tắt bài báo khoa học, 1 trang.
+Giá 5 đô. Làm trong [X] phút. Tuần đầu có [X] đơn.
+
+[B-ROLL: danh sách nhiều dịch vụ bị gạch, chỉ còn lại một]
+[B-ROLL: quay tay đang làm slide trên máy tính]
+
+### Ý 2: Để AI làm bản nháp, bạn làm bản cuối
+AI làm nhanh. Nhưng AI hay sai.
+Khách trả tiền cho phần bạn sửa.
+Cách làm: AI viết bản nháp. Bạn đọc lại. Sửa chỗ sai. Sửa cho tự nhiên.
+**Ví dụ:** Mình cho AI dịch một đoạn hợp đồng.
+Nó dịch "consideration" thành "sự cân nhắc".
+Trong hợp đồng, từ này phải là "khoản đối ứng".
+Sai một chữ là khách mất niềm tin.
+
+[B-ROLL: màn hình chia đôi, bên trái bản AI, bên phải bản đã sửa, chữ sai tô đỏ]
+
+### Ý 3: Tìm khách ở nơi khách đang hỏi
+Đừng chờ khách tìm bạn.
+Hãy vào chỗ khách đang cần người.
+Nhóm Facebook về dịch thuật, làm slide, viết bài.
+Hoặc đăng dịch vụ trên Fiverr.
+Đơn đầu tiên, hãy để giá thấp. Đổi lại, xin khách một lời nhận xét tốt.
+**Ví dụ:** Có người đăng trong nhóm: "Cần dịch gấp 2 trang tài liệu."
+Bạn bình luận ngay. Gửi kèm một đoạn dịch thử miễn phí.
+Khách thấy chất lượng trước. Khách dễ chọn bạn hơn.
+
+[B-ROLL: cuộn bảng tin nhóm Facebook, làm mờ tên và ảnh người đăng]
+[B-ROLL: quay màn hình trang tạo dịch vụ (Gig) trên Fiverr]
+
+### Kết và kêu gọi hành động
+Nhắc lại nhé.
+Một: chọn một việc thật nhỏ.
+Hai: AI làm nháp, bạn làm bản cuối.
+Ba: vào đúng chỗ khách đang hỏi.
+Hôm nay, hãy chọn xong việc đầu tiên của bạn.
+Viết nó vào phần bình luận. Mình sẽ góp ý.
+Có tiền rồi thì xem video này để rút về ngân hàng nhé.
+
+[B-ROLL: màn hình cuối gắn video "Rút tiền Fiverr về Việt Nam" và nút Đăng ký]
+
+### Danh sách cần kiểm tra
+1. Tỷ giá 5$ sang tiền Việt vào ngày đăng video.
+2. "Không cần vốn": Fiverr và nhóm Facebook có thu phí đăng ký hay phí đăng dịch vụ không.
+3. "Không cần giỏi tiếng Anh": có đúng với việc dịch Anh–Việt không, hay chỉ đúng với việc làm slide. Nên nói rõ.
+4. Câu chuyện bạn sinh viên dịch tóm tắt bài báo (giá, thời gian, số đơn): chỉ giữ nếu là chuyện thật, có người đồng ý cho kể.
+5. Ví dụ "consideration" bị AI dịch sai: thử lại với công cụ AI bạn dùng, vì kết quả có thể khác.
+6. Nghĩa của "consideration" trong hợp đồng là "khoản đối ứng" hay "đối价/đền bù": hỏi người làm luật hoặc tra từ điển pháp lý.
+7. Quy định của các nhóm Facebook có cho bình luận chào dịch vụ không.
+8. Fiverr có cho để giá thấp nhất là 5$ không, và người bán thực nhận bao nhiêu sau phí.
+9. Quy định của Fiverr về việc xin khách đánh giá: Fiverr có thể cấm đổi giá rẻ lấy đánh giá tốt. Nếu cấm, phải sửa câu này.
+10. Dịch thử miễn phí: chỉ nên làm một đoạn ngắn, tránh bị khách lợi dụng.
