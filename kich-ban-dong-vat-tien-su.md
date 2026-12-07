@@ -65,8 +65,8 @@ Bấm đăng ký. Video sau, mình kể về loài săn mồi đáng sợ nhất
 ---
 
 ## Danh sách cần kiểm tra
-1. Voi ma mút trên đảo Wrangel tuyệt chủng khoảng bao nhiêu năm trước (tôi nhớ khoảng 4.000 năm).
-2. Kim tự tháp Giza xây khoảng năm nào (tôi nhớ khoảng 4.500 năm trước), để câu "đã xây xong" là đúng.
+1. ✅ Đã kiểm tra: voi ma mút trên đảo Wrangel tuyệt chủng khoảng 4.000 năm trước (một số nguồn nói khoảng 3.600 năm). Nguồn: National Geographic, PBS NOVA, Smithsonian.
+2. ✅ Đã kiểm tra: Đại kim tự tháp Giza xây xong khoảng năm 2560 TCN, tức khoảng 4.500 năm trước. Nguồn: World History Encyclopedia, History.com, Britannica.
 3. Câu mở đầu "khi người Ai Cập xây kim tự tháp, voi ma mút vẫn còn sống": đúng về thời gian, nhưng chỉ đúng với nhóm nhỏ trên đảo Wrangel. Cân nhắc nói rõ hơn.
 4. Meganeura sống khoảng bao nhiêu triệu năm trước, thuộc kỷ nào (tôi nhớ là cuối kỷ Than đá, khoảng 300 triệu năm).
 5. Sải cánh của Meganeura (tôi nhớ khoảng 65–70 cm).
