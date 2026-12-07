@@ -83,3 +83,41 @@ Bấm đăng ký. Video sau, mình kể về loài săn mồi đáng sợ nhất
 14. ✅ To hơn voi châu Phi (voi nặng khoảng 6–7 tấn, vai cao khoảng 3,3 m).
 15. Video sau về "loài săn mồi đáng sợ nhất đại dương tiền sử": chỉ hứa nếu bạn chắc chắn sẽ làm.
 16. Hình dựng và cảnh quay phụ: dùng nguồn được phép sử dụng, ghi nguồn nếu cần.
+
+---
+
+## Đóng gói video
+
+**Từ khóa chính:** động vật tiền sử
+
+### 8 tiêu đề
+1. Động vật tiền sử: Voi ma mút sống cùng kim tự tháp ← **thử trước**
+2. Động vật tiền sử: 3 sự thật khó tin ← thử thứ hai
+3. Động vật tiền sử gần chúng ta hơn bạn nghĩ
+4. Động vật tiền sử: Chuồn chuồn to bằng bồ câu
+5. Động vật tiền sử: Chim chính là khủng long
+6. Động vật tiền sử: Khủng long vẫn còn sống?
+7. Động vật tiền sử to hơn cả voi châu Phi
+8. Động vật tiền sử sống cùng thời kim tự tháp?
+
+### Chữ trên ảnh thu nhỏ
+- **Vẫn còn sống?** (ảnh voi ma mút đứng trước kim tự tháp; đi với tiêu đề 1, 3, 8)
+- **Gà = khủng long** (ảnh con gà cạnh bộ xương khủng long; đi với tiêu đề 5, 6)
+- **To hơn voi** (ảnh Paraceratherium cạnh voi; đi với tiêu đề 7)
+
+### Mô tả
+```
+Động vật tiền sử không xa xôi như bạn nghĩ: voi ma mút vẫn còn sống khi kim tự tháp Ai Cập đã xây xong.
+Video này kể 3 sự thật khó tin về thế giới động vật tiền sử: chuồn chuồn khổng lồ, khủng long còn sống đến ngày nay, và loài thú to hơn cả voi.
+
+Sự thật nào làm bạn bất ngờ nhất? Bình luận cho mình biết nhé!
+
+0:00 Voi ma mút và kim tự tháp
+0:30 Chuồn chuồn khổng lồ Meganeura
+2:00 Khủng long chưa tuyệt chủng hết
+3:15 Paraceratherium: thú to hơn voi
+4:45 Tóm tắt
+
+Nguồn tham khảo: National Geographic, Natural History Museum (London), tạp chí Nature, Guinness World Records.
+```
+Mốc thời gian là ước đoán, sửa lại sau khi dựng video.
