@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Tạo nhạc nền tự tổng hợp (không bản quyền) cho phim "Cây thước đá".
 
-Dùng: python3 scripts/tao-nhac-nen.py   ->  public/nhac-nen.mp3
+Dùng: python3 scripts/tao-nhac-nen.py [--dur 105] [--hits 20.6,45.2] [--out public/nhac-nen.mp3]
 Nền: hợp âm trầm, chậm (Am - F - C - G, mỗi hợp âm 8 giây).
 Tiếng búa đá: đúng lúc máy quay dừng ở mỗi lớp đá và lúc hiện số 1-2-3.
 """
-import subprocess, wave
+import argparse, subprocess, wave
 import numpy as np
 
 SR = 44100
@@ -20,6 +20,13 @@ CHORDS = [  # tần số (Hz), quãng thấp
 ]
 CHORD_LEN = 8.0
 
+ap = argparse.ArgumentParser()
+ap.add_argument("--dur", type=float, default=DUR)
+ap.add_argument("--hits", default=",".join(map(str, HITS)))
+ap.add_argument("--out", default="public/nhac-nen.mp3")
+A = ap.parse_args()
+DUR = A.dur
+HITS = [float(x) for x in A.hits.split(",") if x]
 t = np.arange(int(SR * DUR)) / SR
 
 
@@ -59,15 +66,16 @@ def main():
     mix *= fade
     mix = mix / np.max(np.abs(mix)) * 0.5  # đỉnh khoảng -6 dB
     pcm = (mix * 32767).astype(np.int16)
-    with wave.open("public/nhac-nen.wav", "wb") as w:
+    tmp = A.out[:-4] + ".wav"
+    with wave.open(tmp, "wb") as w:
         w.setnchannels(1)
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes(pcm.tobytes())
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/nhac-nen.wav",
-                    "-b:a", "128k", "public/nhac-nen.mp3"], check=True)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp,
+                    "-b:a", "128k", A.out], check=True)
     assert abs(len(pcm) / SR - DUR) < 0.01
-    print("Xong: public/nhac-nen.mp3")
+    print("Xong:", A.out)
 
 
 if __name__ == "__main__":

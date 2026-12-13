@@ -213,9 +213,10 @@ const Subscribe: React.FC = () => {
   );
 };
 
-const Captions: React.FC = () => {
+export type Cap = { text: string; startMs: number; endMs: number };
+export const Captions: React.FC<{ items: Cap[] }> = ({ items }) => {
   const ms = useT() * 1000;
-  const c = captions.find((x) => ms >= x.startMs && ms < x.endMs + 300);
+  const c = items.find((x) => ms >= x.startMs && ms < x.endMs + 300);
   if (!c) return null;
   return (
     <div style={{ position: "absolute", left: 160, right: 160, bottom: 60, textAlign: "center" }}>
@@ -228,7 +229,7 @@ export const CayThuocDa: React.FC = () => (
   <AbsoluteFill style={{ background: "#241A12" }}>
     <Camera />
     <Overview />
-    <Captions />
+    <Captions items={captions} />
     <Audio src={staticFile("giong-doc.mp3")} />
     {/* Nhạc nền tự tạo bằng scripts/tao-nhac-nen.py; để nhỏ để không át giọng đọc. */}
     <Audio src={staticFile("nhac-nen.mp3")} volume={0.22} />
