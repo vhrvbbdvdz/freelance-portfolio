@@ -12,7 +12,7 @@ Biến tệp kịch bản (.md hoặc .txt) thành:
 ## Cách chạy
 
 ```bash
-pip install -q piper-tts        # lần đầu trong máy mới
+pip install -q "piper-tts<2"     # lần đầu trong máy mới
 python3 .claude/skills/ghep-giong-doc/tts.py <kich-ban.md> <thu-muc-ra> [--speed 1.1]
 ```
 
