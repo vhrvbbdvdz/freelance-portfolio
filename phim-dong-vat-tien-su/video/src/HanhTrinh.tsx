@@ -35,7 +35,7 @@ const CHAPTERS: Chapter[] = [
     facts: [["Năm 2004", "Đảo Ellesmere · Canada · 2004"], ["Đây là cái cổ đầu tiên", "Cái cổ đầu tiên"], ["bản phác thảo đầu tiên", "Vây cá → cánh tay"]] },
   { title: "Chặng 3", name: "Rừng than đá", myaLabel: "≈ 300 triệu năm trước", mya: 300, sky: "#3E4B33", ground: "#2B2A1E", ink: "#E9E2C9",
     animals: [{ C: Meganeura, width: 640, bottom: 640 }, { from: "Tên của nó là Arthropleura", C: Arthropleura, width: 900, bottom: 820 }],
-    facts: [["Sải cánh của nó khoảng bảy mươi", "Meganeura: sải cánh ≈ 70 cm"], ["hai mét sáu", "Arthropleura: ≈ 2,6 m · ≈ 50 kg"], ["Năm 2024", "2024: lần đầu thấy rõ cái đầu"], ["Nhưng giả thuyết này có một điểm yếu", "Giả thuyết ô-xy: còn tranh cãi"]] },
+    facts: [["Sải cánh của nó khoảng bảy mươi", "Meganeura: sải cánh ≈ 70 cm"], ["hai mét sáu", "Arthropleura: ≈ 2,6 m · ≈ 50 kg"], ["Đến năm 2024", "2024: lần đầu thấy rõ cái đầu"], ["Nhưng giả thuyết này có một điểm yếu", "Giả thuyết ô-xy: còn tranh cãi"]] },
   { title: "Chặng 4", name: "Cánh buồm và Đại tuyệt chủng", myaLabel: "≈ 290 – 252 triệu năm trước", mya: 270, sky: "#8E5E3C", ground: "#6E4529", ink: "#F1E4C8",
     animals: [{ C: Dimetrodon, width: 820 }, { from: "Khoảng hai trăm năm mươi hai triệu", C: Volcano, width: 760 }],
     facts: [["Nhưng Dimetrodon không phải", "Không phải khủng long"], ["Còn bất ngờ hơn", "Gần thú có vú hơn"], ["Khoảng hai trăm năm mươi hai triệu", "252 triệu năm trước"], ["tám mươi mốt", "81–94% loài biển biến mất"], ["Trên cạn, khoảng bảy mươi", "≈ 70% họ động vật trên cạn"]] },
@@ -139,7 +139,7 @@ const Animals: React.FC<{ ch: number }> = ({ ch }) => {
   const s0 = chStart(ch);
   const s1 = ch + 1 < CHAPTERS.length ? chStart(ch + 1) : s0 + 60;
   const zoom = interpolate(t, [s0, s1], [1, 1.1], clamp);
-  const starts = c.animals.map((a) => (a.from ? at(ch, a.from) : s0 + 1));
+  const starts = c.animals.map((a) => (a.from ? at(ch, a.from) : s0 + 4.5)); // sau khi tên chương thu về góc
   const idx = starts.reduce((acc, s, i) => (t >= s ? i : acc), 0);
   return (
     <>
