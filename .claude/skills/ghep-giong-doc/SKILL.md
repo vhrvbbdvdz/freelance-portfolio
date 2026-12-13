@@ -35,7 +35,7 @@ python3 .claude/skills/ghep-giong-doc/tts.py <kich-ban.md> <thu-muc-ra> [--speed
 
 ## Giới hạn
 
-- Chỉ có một giọng (giọng nữ, ngữ điệu đều), nghe vẫn ra là máy đọc. Hợp để làm bản nháp hoặc video kiểu giải thích. Muốn giọng tự nhiên hơn thì tự thu giọng hoặc dùng dịch vụ trả phí.
+- Chỉ có một giọng, ngữ điệu đều, nghe vẫn ra là máy đọc. Hợp để làm bản nháp hoặc video kiểu giải thích. Muốn giọng tự nhiên hơn thì tự thu giọng hoặc dùng dịch vụ trả phí.
 - Tên riêng nước ngoài (Meganeura, Paraceratherium) có thể bị đọc sai. Nghe lại; nếu sai, viết lại theo cách đọc tiếng Việt, ví dụ "Mê-ga-nơ-ra".
 - Giọng `vais1000` được tạo từ bộ dữ liệu VAIS-1000, giấy phép CC BY 4.0: được dùng cả cho video kiếm tiền, nhưng phải ghi nguồn. Thêm vào phần mô tả video dòng: "Giọng đọc: Piper TTS, giọng vais1000 (bộ dữ liệu VAIS-1000, CC BY 4.0)".
 
