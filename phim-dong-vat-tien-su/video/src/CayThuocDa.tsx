@@ -230,5 +230,7 @@ export const CayThuocDa: React.FC = () => (
     <Overview />
     <Captions />
     <Audio src={staticFile("giong-doc.mp3")} />
+    {/* Nhạc nền tự tạo bằng scripts/tao-nhac-nen.py; để nhỏ để không át giọng đọc. */}
+    <Audio src={staticFile("nhac-nen.mp3")} volume={0.22} />
   </AbsoluteFill>
 );
