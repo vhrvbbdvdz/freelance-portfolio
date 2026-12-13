@@ -19,6 +19,7 @@ python3 .claude/skills/ghep-giong-doc/tts.py <kich-ban.md> <thu-muc-ra> [--speed
 - Lần đầu chạy, công cụ tự tải giọng `vi_VN-vais1000-medium` (khoảng 60 MB) về `~/.cache/piper`. Việc tải cần mạng mở hai địa chỉ `huggingface.co` và `us.aws.cdn.hf.co`. Môi trường `freelance-portfolio` đã mở sẵn hai địa chỉ này.
 - `--speed`: lớn hơn 1 thì đọc nhanh hơn. Giọng đọc tin tức nên để 1.0–1.15.
 - `--until`: dừng đọc ở dòng này. Mặc định là dòng `---` đầu tiên, nên danh sách cần kiểm tra và phần đóng gói phía sau không bị đọc.
+- `--gap-line`, `--gap-section`: số giây nghỉ giữa câu và giữa đoạn (mặc định 0,35 và 0,9). Phim tài liệu dài nên để khoảng 0,8 và 4.
 
 ## Kịch bản cần viết thế nào để đọc đúng
 

@@ -1,6 +1,6 @@
 # Kịch bản: "Hành trình 500 triệu năm: lịch sử Trái Đất qua các loài động vật tiền sử"
 
-> Phim dài khoảng 30 phút, 14 chương. Mọi con số lấy từ nguồn ghi ở cuối tệp. Chỗ nào khoa học còn tranh cãi thì kịch bản nói rõ.
+> Phim dài khoảng 30 phút, 15 chương. Mọi con số lấy từ nguồn ghi ở cuối tệp. Chỗ nào khoa học còn tranh cãi thì kịch bản nói rõ.
 
 ## Mở đầu
 Hãy tưởng tượng bạn có một cỗ máy thời gian.
@@ -385,6 +385,45 @@ Rồi đàn voi suy giảm rất nhanh, và biến mất.
 Con người chỉ đến đảo vài trăm năm sau đó.
 Nguyên nhân thật sự vẫn là một bí ẩn.
 
+## Chặng mười ba: Làm sao chúng ta biết?
+Trước khi kết thúc, có lẽ bạn đang tự hỏi.
+Không ai sống ở thời đó. Không ai chụp ảnh khủng long.
+Vậy làm sao các nhà khoa học biết được tất cả những điều này?
+Câu trả lời bắt đầu từ hóa thạch.
+Khi một con vật chết, phần lớn cơ thể của nó sẽ bị phân hủy, hoặc bị con vật khác ăn mất.
+Chỉ khi nó bị vùi rất nhanh dưới bùn hoặc cát, xương của nó mới có cơ hội được giữ lại.
+Qua hàng triệu năm, khoáng chất trong nước ngấm dần vào xương, và xương dần biến thành đá.
+Vì vậy, phần lớn sinh vật từng sống không bao giờ trở thành hóa thạch.
+Những gì chúng ta tìm thấy chỉ là một phần rất nhỏ của câu chuyện.
+Đó là lý do những nơi như đá phiến Burgess hay mỏ đá vôi Solnhofen lại quý giá đến vậy.
+Ở đó, đá mịn đến mức giữ lại được cả phần cơ thể mềm và những chiếc lông vũ.
+Câu hỏi tiếp theo là, làm sao biết một hóa thạch bao nhiêu tuổi?
+Các lớp đá thường chồng lên nhau theo thời gian, lớp dưới hình thành trước, lớp trên hình thành sau.
+Nhưng để biết con số chính xác, các nhà khoa học cần một cái đồng hồ.
+Và tro núi lửa chính là một chiếc đồng hồ như vậy.
+Trong tro núi lửa có những nguyên tố phân rã với tốc độ rất đều đặn.
+Đo xem chúng đã phân rã bao nhiêu, ta biết lớp tro đó hình thành cách đây bao lâu.
+Bạn còn nhớ Eoraptor chứ? Tuổi của nó được xác định chính nhờ những lớp tro núi lửa nằm gần hóa thạch.
+Còn kích thước thì sao?
+Thường thì người ta không tìm thấy bộ xương đầy đủ.
+Với Argentinosaurus, các nhà khoa học dùng độ dày xương chân để ước tính cân nặng.
+Với megalodon, họ dựa vào răng và một chuỗi đốt sống.
+Với Arthropleura, họ dựa vào chiều rộng của một mảnh vỏ.
+Mỗi cách đều có sai số, vì vậy các con số thường được đưa ra dưới dạng một khoảng.
+Với những loài sống gần đây hơn, như voi ma mút, các nhà khoa học còn có một công cụ khác.
+Đó là gen.
+Từ xương và răng của voi ma mút, họ có thể đọc được một phần mã gen của chúng.
+Nhờ vậy mà ta biết đàn voi trên đảo Wrangel bắt đầu từ không quá tám con.
+Nhưng với khủng long, cách này gần như không thể, vì chúng đã quá cổ để còn giữ được gen.
+Và điều quan trọng nhất là, khoa học luôn tự sửa sai.
+Hộp sọ Mosasaurus đầu tiên từng bị tưởng nhầm là xương cá voi.
+Mosasaurus từng được cho là dài mười bảy mét, giờ con số đó đã được hạ xuống.
+Paraceratherium từng được cho là nặng ba mươi tấn, giờ chỉ còn mười lăm đến hai mươi tấn.
+Cân nặng của khủng long bạo chúa vẫn đang được tranh luận.
+Mỗi hóa thạch mới có thể thay đổi những gì chúng ta tưởng là đã biết.
+Đó không phải điểm yếu của khoa học.
+Đó chính là sức mạnh của nó.
+
 ## Kết
 Vậy là chúng ta đã đi hết hành trình năm trăm triệu năm.
 Từ những sinh vật kỳ lạ trong biển kỷ Cambri.
@@ -425,4 +464,5 @@ Hẹn gặp lại bạn ở chuyến du hành thời gian tiếp theo.
 - Mosasaurus: hộp sọ 1764 gần Maastricht, tưởng cá voi; hộp sọ thứ hai khoảng 1780, bị Pháp chiếm; tên 1822; dài khoảng 11–12 m (17 m có lẽ quá cao). Megalodon: 15–3,6 triệu năm; nghiên cứu 2025 (Shimada): đốt sống Bỉ khoảng 11 m, cá thể khoảng 16,4 m, tối đa khoảng 24,3 m, thon hơn cá mập trắng; ước tính cũ khoảng 15 m. Nguồn: Wikipedia, National Geographic, DePaul, NSF, AMNH.
 - Thiên thạch: khoảng 10 km, khoảng 66 triệu năm, hố khoảng 200 km, khoảng 75% loài biến mất. Chim: khoảng 5 dòng, mất rừng, mỏ, não (2021). Nguồn: Nature Reviews Earth & Environment (2022), NSF, Smithsonian, The Conversation, Audubon.
 - Paraceratherium, voi ma mút Wrangel: xem phim-dong-vat-tien-su/phan-tich-cac-loai.md. Voi ma mút trên lục địa: khí hậu và con người đều góp phần. Nguồn: Nature News, National Geographic, bioRxiv (2021).
+- Chặng 13 dùng lại các ví dụ đã kiểm tra ở trên (Eoraptor và tro núi lửa, Argentinosaurus và xương chân, megalodon, Arthropleura, gen voi ma mút, Mosasaurus 17 m → 11–12 m, Paraceratherium 30 → 15–20 tấn). Cách hóa thạch hình thành, thứ tự lớp đá, đo tuổi bằng nguyên tố phóng xạ, và gen khủng long không còn: kiến thức phổ thông, không tra nguồn riêng.
 - "Khủng long có mặt hơn 150 triệu năm": từ khoảng 230 triệu năm (Ischigualasto) đến 66 triệu năm (thiên thạch).

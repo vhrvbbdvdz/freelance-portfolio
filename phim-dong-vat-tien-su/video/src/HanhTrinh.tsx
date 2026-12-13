@@ -63,6 +63,9 @@ const CHAPTERS: Chapter[] = [
   { title: "Chặng 12", name: "Kỷ băng hà", myaLabel: "≈ 10.000 – 4.000 năm trước", mya: 0.01, sky: "#C9D6DF", ground: "#EEF2F4", ink: "#23303A",
     animals: [{ C: Mammoth, width: 620 }, { from: "Lúc đó, kim tự tháp Giza", C: Pyramid, width: 700 }],
     facts: [["cả khí hậu thay đổi", "Khí hậu + con người"], ["Đảo Wrangel", "Đảo Wrangel"], ["không quá tám con", "Bắt đầu từ ≤ 8 con"], ["Những con voi ma mút cuối cùng còn sống đến", "≈ 4.000 năm trước"]] },
+  { title: "Chặng 13", name: "Làm sao chúng ta biết?", myaLabel: "Khoa học hóa thạch", mya: 0, sky: "#4A3F33", ground: "#2E271F", ink: "#F1E4C8",
+    animals: [{ C: Sauropod, width: 820 }, { from: "Và tro núi lửa chính là", C: Volcano, width: 700 }, { from: "Với megalodon, họ dựa", C: Megalodon, width: 900, bottom: 700 }, { from: "Đó là gen.", C: Mammoth, width: 620 }],
+    facts: [["Chỉ khi nó bị vùi", "Bị vùi thật nhanh → hóa thạch"], ["Và tro núi lửa chính là", "Tro núi lửa = đồng hồ"], ["dùng độ dày xương chân", "Xương chân → cân nặng"], ["Đó là gen.", "Gen cổ: chỉ với loài gần đây"], ["khoa học luôn tự sửa sai", "Khoa học luôn tự sửa sai"]] },
   { title: "", name: "", myaLabel: "", mya: 0, sky: "#16202B", ground: "#0F161E", ink: "#E9E2C9", animals: [], facts: [] },
 ];
 

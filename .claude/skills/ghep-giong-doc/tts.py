@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Đọc kịch bản tiếng Việt thành giọng nói (Piper, chạy offline) và tạo phụ đề .srt.
 
-Dùng:  python3 tts.py <kich-ban.md> <thu-muc-ra> [--speed 1.0] [--until "---"]
+Dùng:  python3 tts.py <kich-ban.md> <thu-muc-ra> [--speed 1.0] [--until "---"] [--gap-line 0.35] [--gap-section 0.9]
 Ra:    giong-doc.wav, giong-doc.mp3 (nếu có ffmpeg), phu-de.srt
 """
 import argparse, os, re, shutil, subprocess, sys, tempfile, urllib.request, wave
@@ -57,6 +57,8 @@ def main():
     ap.add_argument("outdir")
     ap.add_argument("--speed", type=float, default=1.0, help=">1 đọc nhanh hơn")
     ap.add_argument("--until", default="---", help="dừng đọc ở dòng này")
+    ap.add_argument("--gap-line", type=float, default=GAP_LINE, help="giây nghỉ giữa câu")
+    ap.add_argument("--gap-section", type=float, default=GAP_SECTION, help="giây nghỉ giữa đoạn")
     a = ap.parse_args()
 
     sections = extract(open(a.script, encoding="utf-8").read(), a.until)
@@ -78,7 +80,7 @@ def main():
                     params = params or w.getparams()
                     data = w.readframes(w.getnframes())
                     dur = w.getnframes() / w.getframerate()
-                gap = GAP_SECTION if li == len(sec) - 1 else GAP_LINE
+                gap = a.gap_section if li == len(sec) - 1 else a.gap_line
                 silence = b"\0" * int(gap * params.framerate) * params.sampwidth * params.nchannels
                 frames += [data, silence]
                 n += 1
